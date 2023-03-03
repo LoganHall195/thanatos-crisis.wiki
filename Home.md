@@ -67,4 +67,5 @@ There will be three main types of events:
 ***
 
 **Gamestate Saving**
+
 All values will be saved in session storage, so that even if the user refreshes their page, their gamestate is still there. We may implement a save/load system where the user can save an encrypted gamestate to their clipboard. This will allow them to save it to a text file and come back later to play some more.
