@@ -51,6 +51,7 @@ http://millionthvector.blogspot.com/p/free-sprites.html
 
 **Events**
 [Abridged From FTL](https://ftl.fandom.com/wiki/)
+
 There will be three main types of events:
 * Random Events: Events that appear on arrival in a sector/planet
 * Standard Events: Story events that appear based on the `Current Day/Crisis Date` value
