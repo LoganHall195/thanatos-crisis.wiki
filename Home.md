@@ -15,7 +15,7 @@ X Ship Interaction
 
 X Planet Interaction
 
-X Navigation Map
+✓ Navigation Map
 
 ***
 
