@@ -23,7 +23,7 @@ X Planet Interaction
 The Navigation Map will be the standard page for all activities, with iFrames being loaded to show ship/planet interactions. 
 Some quests will appear as radio waves coming from planets, others will appear when you arrive at a planet.
 
-X Turn Starmap background into a GIF
+✓ Turn Starmap background into a GIF/Video
 
 ***
 
